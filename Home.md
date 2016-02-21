@@ -1,13 +1,13 @@
 # Rubric
 
-* [ ] App conforms to common standards found in the Android Nanodegree General Project Guidelines
+* [x] App conforms to common standards found in the Android Nanodegree General Project Guidelines
 * [x] App uses the Design Support library and its provided widget types (FloatingActionButton, AppBarLayout, SnackBar, etc).
 * [x] App uses CoordinatorLayout for the main activity.
 * [x] App theme extends from AppCompat.
 * [x] App uses an app bar and associated toolbars.
 * [x] App provides a Floating Action Button (FAB) for the most common action(s).
-* [ ] App properly specifies elevations for app bars, FABs, and other elements specified in the Material Design specification.
-* [ ] App provides sufficient space between text and surrounding elements.
+* [x] App properly specifies elevations for app bars, FABs, and other elements specified in the Material Design specification.
+* [x] App provides sufficient space between text and surrounding elements.
 * [x] App has a consistent color theme defined in styles.xml.
 * [x] Color theme does not impact the usability of the app.
 * [x] App uses images that are high quality, specific, and full bleed.
